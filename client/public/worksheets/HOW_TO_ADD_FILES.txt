@@ -1,0 +1,194 @@
+═══════════════════════════════════════════════════════════════
+  HOW TO ADD YOUR WORKSHEET FILES - ELERA PLATFORM
+═══════════════════════════════════════════════════════════════
+
+📁 FOLDER LOCATION:
+Your current location: elera-platform/client/public/worksheets/
+
+📂 AVAILABLE FOLDERS:
+✓ daa/         - Data Structures & Algorithms
+✓ os/          - Operating Systems
+✓ dbms/        - Database Management Systems
+✓ networks/    - Computer Networks
+✓ cloud/       - Cloud Computing
+✓ iot/         - Internet of Things
+✓ ai/          - Principles of AI
+✓ fullstack/   - Full Stack Development
+✓ cpp/         - C++ Programming
+
+═══════════════════════════════════════════════════════════════
+  STEP-BY-STEP INSTRUCTIONS
+═══════════════════════════════════════════════════════════════
+
+METHOD 1: Using Finder (macOS) - EASIEST WAY
+─────────────────────────────────────────────────────────────
+
+1. Open Finder
+2. Navigate to your project folder: elera-platform
+3. Go to: client → public → worksheets
+4. You'll see 9 folders (daa, os, dbms, etc.)
+5. Open the folder for your subject (e.g., "daa" for Data Structures)
+6. DRAG AND DROP your PDF or Word files into that folder
+7. RENAME your files to: worksheet-1.pdf, worksheet-2.pdf, etc.
+
+Example:
+- For DAA Worksheet 1: Save as "worksheet-1.pdf" in the "daa" folder
+- For OS Worksheet 3: Save as "worksheet-3.pdf" in the "os" folder
+
+
+METHOD 2: Using Terminal/Command Line
+─────────────────────────────────────────────────────────────
+
+1. Open Terminal
+2. Navigate to the worksheets folder:
+   cd ~/Desktop/elera-platform/client/public/worksheets
+
+3. Copy your file to the appropriate folder:
+   cp ~/Downloads/my-worksheet.pdf daa/worksheet-1.pdf
+
+4. Or move your file:
+   mv ~/Downloads/my-worksheet.pdf daa/worksheet-1.pdf
+
+
+═══════════════════════════════════════════════════════════════
+  FILE NAMING RULES - VERY IMPORTANT!
+═══════════════════════════════════════════════════════════════
+
+✓ CORRECT NAMES:
+  worksheet-1.pdf
+  worksheet-2.pdf
+  worksheet-3.pdf
+  ...
+  worksheet-10.pdf
+
+✗ WRONG NAMES (Won't work):
+  Worksheet 1.pdf
+  worksheet_1.pdf
+  daa-worksheet-1.pdf
+  my-worksheet.pdf
+
+IMPORTANT: 
+- Use lowercase "worksheet"
+- Use hyphen (-) not underscore (_)
+- Number from 1 to 10
+- File extension: .pdf (recommended) or .docx
+
+
+═══════════════════════════════════════════════════════════════
+  SUPPORTED FILE FORMATS
+═══════════════════════════════════════════════════════════════
+
+✓ PDF files (.pdf) - RECOMMENDED
+✓ Word files (.docx, .doc)
+✓ Text files (.txt)
+
+Note: PDF is recommended because it works on all devices and browsers.
+
+
+═══════════════════════════════════════════════════════════════
+  EXAMPLE: Adding a DAA Worksheet
+═══════════════════════════════════════════════════════════════
+
+Let's say you have a worksheet about "Arrays and Strings":
+
+1. Save/Convert your file to PDF
+2. Navigate to: elera-platform/client/public/worksheets/daa/
+3. Copy your PDF file there
+4. Rename it to: worksheet-1.pdf
+5. Done! Students can now download it from the platform
+
+
+═══════════════════════════════════════════════════════════════
+  QUICK REFERENCE - WORKSHEET NUMBERS
+═══════════════════════════════════════════════════════════════
+
+DATA STRUCTURES & ALGORITHMS (daa):
+  worksheet-1.pdf  → Arrays and Strings - Basic Operations
+  worksheet-2.pdf  → Linked Lists - Implementation
+  worksheet-3.pdf  → Stacks and Queues
+  worksheet-4.pdf  → Binary Trees - Traversal
+  worksheet-5.pdf  → Binary Search Trees
+  worksheet-6.pdf  → Sorting Algorithms
+  worksheet-7.pdf  → Searching Algorithms
+  worksheet-8.pdf  → Graph Algorithms - BFS & DFS
+  worksheet-9.pdf  → Dynamic Programming
+  worksheet-10.pdf → Hashing and Hash Tables
+
+OPERATING SYSTEMS (os):
+  worksheet-1.pdf  → Process Management
+  worksheet-2.pdf  → CPU Scheduling Algorithms
+  worksheet-3.pdf  → Process Synchronization
+  worksheet-4.pdf  → Deadlock Detection
+  worksheet-5.pdf  → Memory Management
+  worksheet-6.pdf  → Page Replacement Algorithms
+  worksheet-7.pdf  → File System Operations
+  worksheet-8.pdf  → Disk Scheduling
+  worksheet-9.pdf  → Inter-Process Communication
+  worksheet-10.pdf → Thread Management
+
+(See WORKSHEETS_GUIDE.md for complete list of all subjects)
+
+
+═══════════════════════════════════════════════════════════════
+  AFTER ADDING FILES
+═══════════════════════════════════════════════════════════════
+
+Option 1: Files work immediately (if server is running)
+  - Just refresh your browser
+  - Go to Worksheets section
+  - Click Download
+
+Option 2: If files don't appear, rebuild:
+  1. Stop the server (Ctrl+C in terminal)
+  2. Run: cd client && npm run build && cd ..
+  3. Run: node server/server-production.js
+  4. Refresh browser
+
+
+═══════════════════════════════════════════════════════════════
+  TESTING YOUR WORKSHEETS
+═══════════════════════════════════════════════════════════════
+
+1. Open browser: http://localhost:3000
+2. Login to your account
+3. Click "Worksheets" in navigation
+4. Select a subject (e.g., "Data Structures & Algorithms")
+5. You'll see 10 worksheets listed
+6. Click "Download PDF" on any worksheet
+7. Your file should download!
+
+
+═══════════════════════════════════════════════════════════════
+  TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════
+
+Problem: File doesn't download
+Solution: 
+  - Check file name is exactly: worksheet-1.pdf (lowercase, hyphen)
+  - Check file is in correct folder (e.g., daa/worksheet-1.pdf)
+  - Rebuild the project (see "After Adding Files" above)
+
+Problem: Wrong file downloads
+Solution:
+  - Make sure file number matches (worksheet-1.pdf for Worksheet 1)
+  - Check you're in the right subject folder
+
+Problem: File not found error
+Solution:
+  - Verify the file exists in the correct location
+  - Check file permissions (should be readable)
+
+
+═══════════════════════════════════════════════════════════════
+  NEED HELP?
+═══════════════════════════════════════════════════════════════
+
+Check these files for more information:
+- WORKSHEETS_GUIDE.md (in project root)
+- README.md (in project root)
+
+Your worksheet folders are located at:
+/Users/tanishkthakur/Desktop/elera-platform/client/public/worksheets/
+
+Happy Teaching! 🎓
+═══════════════════════════════════════════════════════════════

@@ -1,0 +1,51 @@
+═══════════════════════════════════════════════════════════════════════
+  SAMPLE WORKSHEET - Data Structures & Algorithms
+  Worksheet 1: Arrays and Strings - Basic Operations
+═══════════════════════════════════════════════════════════════════════
+
+This is a SAMPLE file to show you how worksheets work.
+
+TO USE THIS:
+1. Replace this file with your actual PDF
+2. Rename your PDF to: worksheet-1.pdf
+3. The "View" and "Download" buttons will work with your PDF
+
+INSTRUCTIONS:
+- Create your worksheet in Word or any editor
+- Save/Export as PDF
+- Name it: worksheet-1.pdf
+- Place it in this folder (daa)
+- Students can now View or Download it!
+
+═══════════════════════════════════════════════════════════════════════
+
+EXAMPLE WORKSHEET CONTENT:
+
+Topic: Arrays and Strings - Basic Operations
+
+Objective:
+Learn to perform basic operations on arrays and strings in your chosen
+programming language.
+
+Experiment 1: Array Declaration and Initialization
+--------------------------------------------------
+1. Declare an integer array of size 10
+2. Initialize it with values 1 to 10
+3. Print all elements
+
+Experiment 2: String Manipulation
+----------------------------------
+1. Create a string variable
+2. Find the length of the string
+3. Convert to uppercase
+4. Reverse the string
+
+Questions:
+----------
+1. What is the time complexity of accessing an array element by index?
+2. How do you concatenate two strings?
+3. What is the difference between mutable and immutable strings?
+
+═══════════════════════════════════════════════════════════════════════
+
+Replace this file with your actual PDF worksheet!

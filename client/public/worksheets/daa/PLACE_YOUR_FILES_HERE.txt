@@ -1,0 +1,22 @@
+📁 DATA STRUCTURES & ALGORITHMS WORKSHEETS
+
+Add your PDF or Word files here with these exact names:
+
+✓ worksheet-1.pdf  → Arrays and Strings - Basic Operations
+✓ worksheet-2.pdf  → Linked Lists - Implementation
+✓ worksheet-3.pdf  → Stacks and Queues
+✓ worksheet-4.pdf  → Binary Trees - Traversal
+✓ worksheet-5.pdf  → Binary Search Trees
+✓ worksheet-6.pdf  → Sorting Algorithms
+✓ worksheet-7.pdf  → Searching Algorithms
+✓ worksheet-8.pdf  → Graph Algorithms - BFS & DFS
+✓ worksheet-9.pdf  → Dynamic Programming
+✓ worksheet-10.pdf → Hashing and Hash Tables
+
+EXAMPLE:
+If you have a worksheet about Arrays, save it as "worksheet-1.pdf" in this folder.
+
+Current folder path:
+elera-platform/client/public/worksheets/daa/
+
+Just drag and drop your files here!
